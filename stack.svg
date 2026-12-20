@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 494" fill="none">
+ <defs>
+  <linearGradient id="back" x2="1" y2="1">
+   <stop stop-color="#875df9"/><stop offset=".44" stop-color="#4820a2"/><stop offset="1" stop-color="#341665"/>
+  </linearGradient>
+  <linearGradient id="foil" x1="0" y1="0" x2=".8" y2="1">
+   <stop stop-color="#9864fb"/><stop offset=".25" stop-color="#7845f2"/>
+   <stop offset=".51" stop-color="#5522d4"/><stop offset=".77" stop-color="#370c98"/><stop offset="1" stop-color="#703fd7"/>
+  </linearGradient>
+  <linearGradient id="edge" x2="1" y2=".4">
+   <stop stop-color="#e6bfff"/><stop offset=".35" stop-color="#8b5dfe"/>
+   <stop offset=".75" stop-color="#b2f5fd"/><stop offset="1" stop-color="#9259f8"/>
+  </linearGradient>
+  <linearGradient id="star" x2=".1" y2="1">
+   <stop stop-color="#edfff7"/><stop offset=".56" stop-color="#82fbc3"/><stop offset="1" stop-color="#4adac6"/>
+  </linearGradient>
+  <pattern id="dots" width="7" height="7" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r=".8" fill="#d3bdff" opacity=".46"/></pattern>
+  <path id="spark" d="M0-100C8-33 24-17 84 0C24 16 8 33 0 100C-8 33-24 16-84 0C-24-17-8-33 0-100Z"/>
+  <g id="ring" stroke="#d6a6ff" stroke-width="1.1" opacity=".68"><ellipse rx="108" ry="63"/><ellipse rx="113" ry="69"/></g>
+  <filter id="shadow" x="-50%" y="-40%" width="210%" height="204%"><feDropShadow dx="1" dy="14" stdDeviation="16" flood-color="#0c0033" flood-opacity=".42"/></filter>
+ </defs>
+ <g transform="translate(277 247)">
+  <g transform="rotate(-23) translate(-58 6)" filter="url(#shadow)">
+   <rect x="-120" y="-168" width="240" height="336" rx="18" fill="url(#back)" stroke="url(#edge)" stroke-width="3"/>
+   <rect x="-108" y="-156" width="216" height="312" rx="10" fill="url(#dots)" stroke="#ae8ae6"/>
+   <path d="M-101 72L-51 130M-101 91L-51 149M-101 110L-68 149M-101 129L-85 149" stroke="#bdaeff" stroke-width="3"/>
+  </g>
+  <g transform="rotate(-7) translate(-23 -4)" filter="url(#shadow)">
+   <rect x="-121" y="-170" width="242" height="340" rx="18" fill="url(#back)" stroke="url(#edge)" stroke-width="3"/>
+   <rect x="-111" y="-160" width="222" height="320" rx="10" stroke="#cfbaff" stroke-width="1.8"/>
+   <rect x="-103" y="-151" width="206" height="302" rx="8" stroke="#c1a5ff"/>
+  </g>
+  <g transform="rotate(12) translate(39 -9)" filter="url(#shadow)">
+   <rect x="-130" y="-179" width="260" height="360" rx="19" fill="#320d8c" stroke="#c8adff" stroke-width="3"/>
+   <rect x="-130" y="-183" width="260" height="360" rx="19" fill="url(#foil)" stroke="url(#edge)" stroke-width="4"/>
+   <rect x="-118" y="-171" width="236" height="336" rx="10" stroke="#c8b5ff" stroke-width="1.3"/>
+   <rect x="-113" y="-166" width="226" height="326" rx="8" stroke="#b690ff" stroke-width=".8" fill="url(#dots)"/>
+   <use href="#ring" transform="rotate(35)"/><use href="#ring" transform="rotate(-35)"/>
+   <use href="#ring" transform="rotate(90) scale(1.27)"/>
+   <use href="#spark" fill="url(#star)"/>
+   <use href="#spark" fill="#d6fff4" transform="translate(-74 -118) scale(.19)"/>
+   <use href="#spark" fill="#d6fff4" transform="translate(74 118) scale(.19)"/>
+   <path d="M-91 117H-43M-91 124H-62M91-117H43M91-124H62" stroke="#b39afa" stroke-width="3"/>
+  </g>
+  <g fill="#87f3c8"><use href="#spark" transform="translate(-195 -149) scale(.29)"/><use href="#spark" transform="translate(189 156) scale(.31)"/></g>
+  <g fill="#d9c5ff"><use href="#spark" transform="translate(-167 -174) scale(.09)"/><use href="#spark" transform="translate(215 127) scale(.12)"/></g>
+ </g>
+</svg>
